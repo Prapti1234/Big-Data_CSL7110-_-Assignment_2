@@ -1,4 +1,4 @@
-# Big-Data_CSL7110-_-Assignment_2
+# Big-Data_CSL7110_Assignment_2
 
 This assignment implements k-grams, MinHashing, and Locality Sensitive Hashing (LSH) on text documents and the MovieLens 100k dataset.
 
